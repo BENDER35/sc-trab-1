@@ -1,0 +1,28 @@
+# Configuración del servidor de correo SMTP (Gmail, Outlook, etc.)
+smtp:
+  server: "smtp.gmail.com"
+  port: 587
+  user: "rodri.caballero.340@gmail.com"
+  password: "wjot mvoo yfkw pwpw" # En Gmail, genera una "Contraseña de aplicación" (16 caracteres)
+
+# Datos del candidato
+candidate:
+  name: "Rodrigo Caballero"
+  role_title: "Tecnico de soporte"
+  cv_path: "/home/bender/Documentos/CV's/cv 2026 rodrigo 2.pdf" # Ruta al PDF de tu currículum
+
+# Criterios de búsqueda
+search:
+  keywords:
+    - "Python Developer"
+    - "Backend Engineer"
+  location:          # Acepta un string o una lista de ubicaciones
+    - "España"
+    - "Madrid"
+    - "Barcelona"
+  max_results_per_query: 10
+
+# Modo de simulación:
+# true  -> NO envía correos reales; muestra en terminal la simulación y guarda logs.
+# false -> Envía correos reales mediante SMTP.
+dry_run: false
