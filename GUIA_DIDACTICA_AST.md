@@ -1,0 +1,65 @@
+# Guía didáctica: 🤖 Job Hunter — Automatizador de Candidaturas y Mercado Oculto
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `install.sh` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+script en Python diseñado pa rastrear ofertas públicas en portales ATS (Lever, Greenhouse, Workable, etc.) y oportunidades en l’ mercado oculto (candidaturas espontáneas a empresas del sector), extrayendo correos de contacto y enviando tu currículum de forma personalizada.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/sc-trab-1.git
+cd sc-trab-1
+chmod +x install.sh
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./install.sh --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+bash install.sh
+bash install.sh --here      # entorno en ./venv
+bash install.sh --default   # entorno en ~/.job_hunter/venv
+bash install.sh --path ~/entornos/job_hunter   # entorno en la ruta indicada
+bash install.sh -y          # asume "sí" en todas las preguntas
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x install.sh` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: Script en Python diseñado para rastrear ofertas públicas en portales ATS (Lever, Greenhouse, Workable, etc.) y oportunidades en el mercado oculto (candidaturas espontáneas a empresas del sector), extrayendo correos de contacto y enviando tu currículum de forma personalizada..
