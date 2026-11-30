@@ -138,3 +138,17 @@ At the end it prints a **summary**: sites analyzed, emails found, sent, simulate
 ## ⚠️ Responsible use
 
 This tool automates email sending. Use it wisely: run first tests with `dry_run: true`, respect the pauses the script applies between requests and sends, and avoid mass spam (it can damage your reputation as a candidate and may violate anti-spam laws in your country).
+
+## Windows usage
+
+- **WSL2 (recommended):** run `wsl --install`, open Ubuntu and use the `.sh` scripts as on Linux.
+- **Native PowerShell:** the mirror scripts have `.ps1` versions in `scripts/`:
+
+```powershell
+$env:GITLAB_TOKEN = "your-gitlab-token"
+.\scripts\mirror-to-gitlab.ps1
+$env:GH_TOKEN = "your-github-token"
+.\scripts\mirror-to-github.ps1
+```
+
+- If the main script is Bash-only, run it from WSL or Git Bash.

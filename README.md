@@ -138,3 +138,17 @@ Al terminar muestra un **resumen**: sitios analizados, emails encontrados, envia
 ## ⚠️ Uso responsable
 
 Este herramienta automatiza envíos de correo. Úsala con criterio: haz primeras pruebas con `dry_run: true`, respeta las pausas que el script aplica entre peticiones y envíos, y evita el spam masivo (puede dañar tu reputación como candidato y violar la ley anti-spam de tu país).
+
+## Uso en Windows
+
+- **WSL2 (recomendado):** `wsl --install`, después abre Ubuntu y ejecuta los scripts `.sh` como en Linux.
+- **PowerShell nativo:** los scripts de espejo tienen versión `.ps1` en `scripts/`:
+
+```powershell
+$env:GITLAB_TOKEN = "tu-token-de-gitlab"
+.\scripts\mirror-to-gitlab.ps1
+$env:GH_TOKEN = "tu-token-de-github"
+.\scripts\mirror-to-github.ps1
+```
+
+- Si el script principal solo existe en Bash, ejecútalo desde WSL o Git Bash.
